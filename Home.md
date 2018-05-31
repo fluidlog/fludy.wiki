@@ -19,3 +19,7 @@ cd fludy
 git pull
 [optional] git submodule foreach git pull origin master
 ```
+
+# Documentation
+
+You can read the dev life of the project [here](https://hackmd.lescommuns.org/EwQwHArAnMDsCmBaAxgZgAysQFmOgbIiOsACZETyzICMEpUIIwQA?view#). 
